@@ -1,0 +1,6 @@
+@AuthenticationExample_HostAddress = http://localhost:5075
+
+GET {{AuthenticationExample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

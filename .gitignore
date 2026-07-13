@@ -1,0 +1,32 @@
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.dbmdl
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# User-specific files
+*.rsuser
+*.pidb
+*.pdb
+*.opendb
+*.VC.db
+
+# Environment / secrets
+appsettings.Local.json
+secrets.json
+.env
